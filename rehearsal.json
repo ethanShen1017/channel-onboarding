@@ -1,0 +1,132 @@
+{
+  "bindings": [
+    {
+      "channel": "wechat",
+      "account": "primary",
+      "route": "desktop",
+      "receiver": "alpha",
+      "workspace": "space-alpha"
+    },
+    {
+      "channel": "wechat",
+      "account": "secondary",
+      "route": "official",
+      "receiver": "bravo",
+      "workspace": "space-bravo"
+    },
+    {
+      "channel": "whatsapp",
+      "account": "primary",
+      "route": "official",
+      "receiver": "charlie",
+      "workspace": "space-charlie"
+    },
+    {
+      "channel": "telegram",
+      "account": "primary",
+      "route": "official",
+      "receiver": "delta",
+      "workspace": "space-delta"
+    }
+  ],
+  "pages": [
+    {
+      "receiver": "alpha",
+      "mode": "history",
+      "channel": "wechat",
+      "observed_account": "primary",
+      "events": [
+        {
+          "channel": "wechat",
+          "account": "primary",
+          "sequence": 1,
+          "event": "past",
+          "chat": "sample"
+        }
+      ]
+    },
+    {
+      "receiver": "bravo",
+      "mode": "history",
+      "channel": "wechat",
+      "observed_account": "secondary",
+      "events": []
+    },
+    {
+      "receiver": "charlie",
+      "mode": "history",
+      "channel": "whatsapp",
+      "observed_account": "primary",
+      "events": []
+    },
+    {
+      "receiver": "delta",
+      "mode": "history",
+      "channel": "telegram",
+      "observed_account": "primary",
+      "events": []
+    },
+    {
+      "receiver": "alpha",
+      "mode": "live",
+      "events": [
+        {
+          "channel": "wechat",
+          "account": "primary",
+          "sequence": 2,
+          "event": "latest",
+          "chat": "sample"
+        },
+        {
+          "channel": "wechat",
+          "account": "primary",
+          "sequence": 2,
+          "event": "latest",
+          "chat": "sample"
+        }
+      ]
+    },
+    {
+      "receiver": "bravo",
+      "mode": "live",
+      "events": [
+        {
+          "channel": "wechat",
+          "account": "secondary",
+          "sequence": 1,
+          "event": "latest",
+          "chat": "sample",
+          "media": true
+        }
+      ]
+    },
+    {
+      "receiver": "charlie",
+      "mode": "live",
+      "events": [
+        {
+          "channel": "whatsapp",
+          "account": "primary",
+          "sequence": 1,
+          "event": "latest",
+          "chat": "sample",
+          "kind": "group"
+        }
+      ]
+    },
+    {
+      "receiver": "delta",
+      "mode": "live",
+      "events": [
+        {
+          "channel": "telegram",
+          "account": "primary",
+          "sequence": 1,
+          "event": "latest",
+          "chat": "sample",
+          "outgoing": true
+        }
+      ]
+    }
+  ]
+}
